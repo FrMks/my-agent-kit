@@ -1,3 +1,10 @@
+# My Agent Kit
+
+This repository provides shared agent skills and workflow guidance for multiple cases. The root holds shared configuration, [.agents/skills/](.agents/skills/) holds the Matt Pocock skills, and [docs/agents/](docs/agents/) holds workflow guidance.
+
+Keep case-specific work, terms, and decisions under the corresponding directory in cases/. The first case is the [Process Panel](cases/process-panel/).
+
+
 ## Agent skills
 
 ### Issue tracker
