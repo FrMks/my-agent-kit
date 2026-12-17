@@ -12,7 +12,7 @@ Use the default Matt Pocock triage labels. See [the triage label mapping](docs/a
 
 ### Domain docs
 
-Use a single-context layout with a root glossary and ADRs under docs/adr/. See [the domain docs guide](docs/agents/domain.md).
+Use a multi-context layout. Give each case its own glossary, register it in [GLOSSARY-MAP.md](GLOSSARY-MAP.md), and keep case-specific ADRs with the case. See [the domain docs guide](docs/agents/domain.md).
 
 ### Skill discovery
 
